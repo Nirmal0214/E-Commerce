@@ -25,7 +25,7 @@ Key features include:
 
 For any inquiries, please contact:
 
-* Github: https://github.com/aliseyedi01
+* Github: https://github.com/Nirmal0214
 """
 
 
@@ -35,7 +35,7 @@ app = FastAPI(
     version="1.0.0",
     contact={
         "name": "Ali Seyedi",
-        "url": "https://github.com/aliseyedi01",
+        "url": "https://github.com/Nirmal0214",
     },
     swagger_ui_parameters={
         "syntaxHighlight.theme": "monokai",
